@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="cream">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventaris Lab TKJ — Rendra Pratama Putra (12TKJ2)</title>
+  <link rel="icon" type="image/png" href="images/logo-rendra.png">
+  <link rel="apple-touch-icon" href="images/logo-rendra.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14">
+  <script>
+    (function () {
+      var t = localStorage.getItem('tkj_inventaris_theme_v1');
+      if (t === 'light' || t === 'cream') {
+        document.documentElement.setAttribute('data-theme', t);
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Initial Page Loader -->
+  <div id="pageLoader" class="page-loader" role="status" aria-live="polite" aria-label="Memuat Inventaris Lab TKJ">
+    <div class="loader-card">
+      <div class="loader-logo-wrap">
+        <span class="loader-halo" aria-hidden="true"></span>
+        <span class="loader-ring loader-ring--outer" aria-hidden="true"></span>
+        <span class="loader-ring loader-ring--inner" aria-hidden="true"></span>
+        <img src="images/logo-rendra.png" alt="Logo Lab TKJ" class="loader-logo">
+      </div>
+      <div class="loader-title">Inventaris Lab TKJ</div>
+      <div id="loaderStatus" class="loader-subtitle">Menghubungkan ke sistem lab...</div>
+      <div class="loader-progress-meta">
+        <span class="loader-meta-label">Rendra Pratama Putra &bull; XII TKJ 2</span>
+        <strong id="loaderPercent" class="loader-percent">0%</strong>
+      </div>
+      <div class="loader-bar" aria-hidden="true">
+        <span id="loaderBarFill" class="loader-bar-fill"></span>
+      </div>
+    </div>
+  </div>
+  <!-- Top Enterprise Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="#top" class="brand-group">
+          <div class="brand-mark">
+            <img src="images/logo-rendra.png" alt="Logo Lab TKJ" class="brand-logo">
+          </div>
+          <div>
+            <h1 class="brand-title">Inventaris Lab TKJ</h1>
+            <p class="brand-subtitle">Rendra Pratama Putra &bull; Absen 28 &bull; XII TKJ 2</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="nav-links" aria-label="Navigasi Utama">
+          <a href="#statistik" class="nav-link">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M7.5 1.018a7 7 0 0 0-4.79 11.566L7.5 7.793zm1 0V7.5h6.482A7 7 0 0 0 8.5 1.018M14.982 8.5H8.207l-4.79 4.79A7 7 0 0 0 14.982 8.5M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8" />
+            </svg>
+            <span>Statistik</span>
+          </a>
+          <a href="#daftar-perangkat" class="nav-link">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M4 2v2H2V2zm1 12v-2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V7a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m5 10v-2a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V7a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V2a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1M9 2v2H7V2zm5 0v2h-2V2zM4 7v2H2V7zm5 0v2H7V7zm5 0h-2v2h2zM4 12v2H2v-2zm5 0v2H7v-2zm5 0v2h-2v-2zM12 1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm-1 6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm1 4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z" />
+            </svg>
+            <span>Daftar Perangkat</span>
+          </a>
+          <a href="#tentang" class="nav-link">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+              <path
+                d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+            </svg>
+            <span>Info Proyek</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Desktop Actions -->
+      <div class="topbar-actions">
+        <div class="theme-switch" role="group" aria-label="Pilih Mode Tema">
+          <button type="button" class="theme-btn is-active" data-theme-value="cream" aria-pressed="true">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 .5a.5.5 0 0 1 .5.5v1.5a.5.5 0 0 1-1 0V1a.5.5 0 0 1 .5-.5m-4.95 2.05a.5.5 0 0 1 .707 0l1.06 1.06a.5.5 0 0 1-.707.708l-1.06-1.06a.5.5 0 0 1 0-.708m9.9 0a.5.5 0 0 1 0 .708l-1.06 1.06a.5.5 0 1 1-.708-.707l1.06-1.06a.5.5 0 0 1 .708 0M8 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7" />
+            </svg>
+            <span>Cream</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8" />
+            </svg>
+            <span>Light</span>
+          </button>
+        </div>
+
+        <button type="button" id="btnExport" class="btn btn-secondary" title="Unduh data inventaris sebagai file JSON">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h5.5zm-3 0A1.5 1.5 0 0 1 9.5 3V1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4.5z" />
+            <path
+              d="M8.5 6.5a.5.5 0 0 0-1 0v3.793L6.354 9.146a.5.5 0 1 0-.708.708l2 2a.5.5 0 0 0 .708 0l2-2a.5.5 0 0 0-.708-.708L8.5 10.293z" />
+          </svg>
+          <span>Ekspor JSON</span>
+        </button>
+        <button type="button" id="btnReset" class="btn btn-reset" title="Kembalikan data ke bawaan data.json">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z" />
+            <path
+              d="M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466" />
+          </svg>
+          <span>Reset Data</span>
+        </button>
+        <button type="button" id="btnTambah" class="btn btn-primary">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+          </svg>
+          <span>Tambah Alat</span>
+        </button>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button type="button" id="btnHamburger" class="hamburger-btn" aria-label="Buka menu navigasi"
+        aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="icon-menu" width="22" height="22" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+          <path fill-rule="evenodd"
+            d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+        </svg>
+        <svg class="icon-close" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+          <path
+            d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi Mobile">
+        <a href="#statistik" class="mobile-nav-link">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M7.5 1.018a7 7 0 0 0-4.79 11.566L7.5 7.793zm1 0V7.5h6.482A7 7 0 0 0 8.5 1.018M14.982 8.5H8.207l-4.79 4.79A7 7 0 0 0 14.982 8.5M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8" />
+          </svg>
+          <span>Statistik Kondisi</span>
+        </a>
+        <a href="#daftar-perangkat" class="mobile-nav-link">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M4 2v2H2V2zm1 12v-2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V7a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m5 10v-2a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V7a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1m0-5V2a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1M9 2v2H7V2zm5 0v2h-2V2zM4 7v2H2V7zm5 0v2H7V7zm5 0h-2v2h2zM4 12v2H2v-2zm5 0v2H7v-2zm5 0v2h-2v-2zM12 1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm-1 6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm1 4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z" />
+          </svg>
+          <span>Daftar Perangkat</span>
+        </a>
+        <a href="#tentang" class="mobile-nav-link">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+            <path
+              d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+          </svg>
+          <span>Info Proyek</span>
+        </a>
+      </nav>
+
+      <div class="mobile-section">
+        <span class="mobile-section-label">Mode Tampilan</span>
+        <div class="theme-switch theme-switch--full" role="group" aria-label="Pilih Mode Tema Mobile">
+          <button type="button" class="theme-btn is-active" data-theme-value="cream" aria-pressed="true">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 .5a.5.5 0 0 1 .5.5v1.5a.5.5 0 0 1-1 0V1a.5.5 0 0 1 .5-.5m-4.95 2.05a.5.5 0 0 1 .707 0l1.06 1.06a.5.5 0 0 1-.707.708l-1.06-1.06a.5.5 0 0 1 0-.708m9.9 0a.5.5 0 0 1 0 .708l-1.06 1.06a.5.5 0 1 1-.708-.707l1.06-1.06a.5.5 0 0 1 .708 0M8 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7" />
+            </svg>
+            <span>Cream Mode</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8" />
+            </svg>
+            <span>Light Mode</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-actions">
+        <button type="button" id="btnTambahMobile" class="btn btn-primary">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+          </svg>
+          <span>Tambah Alat</span>
+        </button>
+        <div class="mobile-actions-row">
+          <button type="button" id="btnExportMobile" class="btn btn-secondary">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h5.5zm-3 0A1.5 1.5 0 0 1 9.5 3V1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4.5z" />
+              <path
+                d="M8.5 6.5a.5.5 0 0 0-1 0v3.793L6.354 9.146a.5.5 0 1 0-.708.708l2 2a.5.5 0 0 0 .708 0l2-2a.5.5 0 0 0-.708-.708L8.5 10.293z" />
+            </svg>
+            <span>Ekspor JSON</span>
+          </button>
+          <button type="button" id="btnResetMobile" class="btn btn-reset">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path fill-rule="evenodd" d="M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z" />
+              <path
+                d="M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466" />
+            </svg>
+            <span>Reset Data</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Full-Width Workspace -->
+  <main id="top" class="workspace">
+    <!-- Dashboard Statistik: Mini Donut / Ring Visual -->
+    <section id="statistik" class="stats-section" aria-label="Ringkasan Statistik Inventaris">
+      <!-- Card 2: Mini Ring Baik -->
+      <article class="stat-card">
+        <div class="ring-wrapper">
+          <svg class="donut-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="donut-track" cx="50" cy="50" r="38"></circle>
+            <circle id="ringBaik" class="donut-seg donut-seg--baik" cx="50" cy="50" r="38"></circle>
+          </svg>
+          <div class="ring-center">
+            <span id="pctBaik" class="ring-pct">0%</span>
+          </div>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label">Kondisi Baik</span>
+          <strong id="countBaik" class="stat-count">0 Unit</strong>
+          <span class="stat-note">Siap digunakan praktikum</span>
+        </div>
+      </article>
+
+      <!-- Card 3: Mini Ring Perbaikan -->
+      <article class="stat-card">
+        <div class="ring-wrapper">
+          <svg class="donut-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="donut-track" cx="50" cy="50" r="38"></circle>
+            <circle id="ringPerbaikan" class="donut-seg donut-seg--perbaikan" cx="50" cy="50" r="38"></circle>
+          </svg>
+          <div class="ring-center">
+            <span id="pctPerbaikan" class="ring-pct">0%</span>
+          </div>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label">Perlu Perbaikan</span>
+          <strong id="countPerbaikan" class="stat-count">0 Unit</strong>
+          <span class="stat-note">Dalam antrean maintenance</span>
+        </div>
+      </article>
+
+      <!-- Card 4: Mini Ring Rusak -->
+      <article class="stat-card">
+        <div class="ring-wrapper">
+          <svg class="donut-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="donut-track" cx="50" cy="50" r="38"></circle>
+            <circle id="ringRusak" class="donut-seg donut-seg--rusak" cx="50" cy="50" r="38"></circle>
+          </svg>
+          <div class="ring-center">
+            <span id="pctRusak" class="ring-pct">0%</span>
+          </div>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label">Kondisi Rusak</span>
+          <strong id="countRusak" class="stat-count">0 Unit</strong>
+          <span class="stat-note">Tidak dapat beroperasi</span>
+        </div>
+      </article>
+
+      <!-- Card 5: Persentase Kondisi Lab -->
+      <article class="stat-card">
+        <div class="ring-wrapper">
+          <svg class="donut-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="donut-track" cx="50" cy="50" r="38"></circle>
+            <circle id="ringLab" class="donut-seg donut-seg--baik" cx="50" cy="50" r="38"></circle>
+          </svg>
+          <div class="ring-center">
+            <span id="pctLabRing" class="ring-pct">0%</span>
+          </div>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label">Persentase</span>
+          <strong id="pctLab" class="stat-count">0%</strong>
+          <span class="stat-note">Kondisi lab saat ini</span>
+        </div>
+      </article>
+
+      <!-- Card 1: Donut Ring Ringkasan Keseluruhan -->
+      <article class="stat-card stat-card--overview">
+        <div class="ring-wrapper ring-wrapper--lg">
+          <svg class="donut-svg" viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="donut-track" cx="60" cy="60" r="46"></circle>
+            <circle id="segRusak" class="donut-seg donut-seg--rusak" cx="60" cy="60" r="46"></circle>
+            <circle id="segPerbaikan" class="donut-seg donut-seg--perbaikan" cx="60" cy="60" r="46"></circle>
+            <circle id="segBaik" class="donut-seg donut-seg--baik" cx="60" cy="60" r="46"></circle>
+          </svg>
+          <div class="ring-center">
+            <span id="totalAlat" class="ring-total">0</span>
+            <span class="ring-caption">Total Unit</span>
+          </div>
+        </div>
+        <div class="overview-legend">
+          <h2 class="stat-heading">Kondisi Alat</h2>
+          <ul class="legend-list">
+            <li>
+              <span class="legend-dot dot--baik"></span>
+              <span class="legend-label">Baik</span>
+              <strong id="legendBaik" class="legend-val">0</strong>
+            </li>
+            <li>
+              <span class="legend-dot dot--perbaikan"></span>
+              <span class="legend-label">Perbaikan</span>
+              <strong id="legendPerbaikan" class="legend-val">0</strong>
+            </li>
+            <li>
+              <span class="legend-dot dot--rusak"></span>
+              <span class="legend-label">Rusak</span>
+              <strong id="legendRusak" class="legend-val">0</strong>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Filter & Search Toolbar -->
+    <section id="daftar-perangkat" class="toolbar" aria-label="Pencarian dan Filter Perangkat">
+      <div class="toolbar-filters">
+        <div class="search-box">
+          <svg class="search-icon" width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+          </svg>
+          <input type="search" id="searchInput" placeholder="Cari nama alat, merk, nomor rak, atau kode..."
+            autocomplete="off">
+        </div>
+
+        <select id="filterKategori" class="select-control" aria-label="Filter Kategori">
+          <option value="all">Semua Kategori</option>
+          <option value="Router & Gateway">Router &amp; Gateway</option>
+          <option value="Switch & Hub">Switch &amp; Hub</option>
+          <option value="Wireless & AP">Wireless &amp; AP</option>
+          <option value="Fiber Optik & Kabel">Fiber Optik &amp; Kabel</option>
+          <option value="Alat Ukur & Tools">Alat Ukur &amp; Tools</option>
+          <option value="Server & Rack">Server &amp; Rack</option>
+        </select>
+
+        <select id="filterKondisi" class="select-control" aria-label="Filter Kondisi">
+          <option value="all">Semua Kondisi</option>
+          <option value="Baik">Baik</option>
+          <option value="Perbaikan">Perbaikan</option>
+          <option value="Rusak">Rusak</option>
+        </select>
+      </div>
+
+      <div class="toolbar-meta">
+        <span id="resultCount" class="result-count">Menampilkan 0 perangkat</span>
+      </div>
+    </section>
+
+    <!-- Grid Card Container -->
+    <section id="deviceGrid" class="device-grid" aria-live="polite" aria-label="Daftar Perangkat Lab">
+      <!-- Cards rendered dynamically by app.js -->
+    </section>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="empty-state" hidden>
+      <div class="empty-icon" aria-hidden="true">
+        <svg width="36" height="36" fill="currentColor" viewBox="0 0 16 16">
+          <path
+            d="M4.98 4a.5.5 0 0 0-.39.188L1.54 8H6a.5.5 0 0 1 .5.5 1.5 1.5 0 1 0 3 0A.5.5 0 0 1 10 8h4.46l-3.05-3.812A.5.5 0 0 0 11.02 4zm9.954 5H10.45a2.5 2.5 0 0 1-4.9 0H1.066l.32 2.562a.5.5 0 0 0 .497.438h12.234a.5.5 0 0 0 .496-.438zM3.809 3.563A1.5 1.5 0 0 1 4.981 3h6.038a1.5 1.5 0 0 1 1.172.563l3.7 4.625a.5.5 0 0 1 .105.374l-.39 3.124A1.5 1.5 0 0 1 14.117 13H1.883a1.5 1.5 0 0 1-1.489-1.314l-.39-3.124a.5.5 0 0 1 .106-.374z" />
+        </svg>
+      </div>
+      <h3>Perangkat tidak ditemukan</h3>
+      <p>Tidak ada perangkat yang cocok dengan pencarian atau filter yang dipilih.</p>
+      <button type="button" id="btnClearFilter" class="btn btn-secondary">
+        <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+          <path
+            d="M11.534 7h3.932a.25.25 0 0 1 .192.41l-1.966 2.36a.25.25 0 0 1-.384 0l-1.966-2.36a.25.25 0 0 1 .192-.41m-11 2h3.932a.25.25 0 0 0 .192-.41L2.692 6.23a.25.25 0 0 0-.384 0L.342 8.59A.25.25 0 0 0 .534 9" />
+          <path fill-rule="evenodd"
+            d="M8 3c-1.552 0-2.94.707-3.857 1.818a.5.5 0 1 1-.771-.636A6.002 6.002 0 0 1 13.917 7H12.9A5 5 0 0 0 8 3M3.1 9a5.002 5.002 0 0 0 8.757 2.182.5.5 0 1 1 .771.636A6.002 6.002 0 0 1 2.083 9z" />
+        </svg>
+        <span>Tampilkan Semua</span>
+      </button>
+    </div>
+  </main>
+
+  <footer id="tentang" class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-text">
+        <span class="footer-item">Proyek Inventaris Lab TKJ</span>
+        <span class="footer-sep footer-sep--break" aria-hidden="true">&bull;</span>
+        <strong class="footer-item">Rendra Pratama Putra</strong>
+        <span class="footer-sep footer-sep--break" aria-hidden="true">&bull;</span>
+        <span class="footer-item">Absen 28</span>
+        <span class="footer-sep" aria-hidden="true">&bull;</span>
+        <span class="footer-item">Kelas XII TKJ 2</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal Popup: Tambah / Edit Perangkat -->
+  <div id="deviceModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modalTitle">Tambah Perangkat Baru</h2>
+        <button type="button" id="btnCloseModal" class="modal-close" aria-label="Tutup modal">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="deviceForm" class="modal-body" novalidate>
+        <input type="hidden" id="fieldId">
+
+        <div class="form-group">
+          <label for="fieldNama">Nama Alat <span class="req">*</span></label>
+          <input type="text" id="fieldNama" placeholder="Contoh: Catalyst 2960-X 24 Port" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fieldMerk">Merk / Brand <span class="req">*</span></label>
+            <input type="text" id="fieldMerk" list="merkSuggestions" placeholder="Contoh: Cisco, MikroTik" required>
+            <datalist id="merkSuggestions">
+              <option value="Cisco"></option>
+              <option value="MikroTik"></option>
+              <option value="Ubiquiti"></option>
+              <option value="TP-Link"></option>
+              <option value="Fluke Networks"></option>
+              <option value="Sumitomo"></option>
+              <option value="Dell"></option>
+              <option value="Panduit"></option>
+            </datalist>
+          </div>
+
+          <div class="form-group">
+            <label for="fieldRak">Nomor Rak / Meja <span class="req">*</span></label>
+            <input type="text" id="fieldRak" placeholder="Contoh: Rak A-01 / Meja 02" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fieldKategori">Kategori <span class="req">*</span></label>
+            <select id="fieldKategori" required>
+              <option value="" disabled selected>Pilih kategori...</option>
+              <option value="Router & Gateway">Router &amp; Gateway</option>
+              <option value="Switch & Hub">Switch &amp; Hub</option>
+              <option value="Wireless & AP">Wireless &amp; AP</option>
+              <option value="Fiber Optik & Kabel">Fiber Optik &amp; Kabel</option>
+              <option value="Alat Ukur & Tools">Alat Ukur &amp; Tools</option>
+              <option value="Server & Rack">Server &amp; Rack</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="fieldKondisi">Kondisi <span class="req">*</span></label>
+            <select id="fieldKondisi" required>
+              <option value="Baik">Baik</option>
+              <option value="Perbaikan">Perbaikan</option>
+              <option value="Rusak">Rusak</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="formError" class="form-error" role="alert" hidden></p>
+
+        <div class="modal-footer">
+          <button type="button" id="btnCancelModal" class="btn btn-secondary">Batal</button>
+          <button type="submit" id="btnSaveModal" class="btn btn-primary">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z" />
+            </svg>
+            <span>Simpan Perangkat</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Popup: Konfirmasi Hapus -->
+  <div id="deleteModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle" hidden>
+    <div class="modal-dialog modal-dialog--sm">
+      <div class="modal-header">
+        <h2 id="deleteModalTitle">Hapus Perangkat?</h2>
+        <button type="button" id="btnCloseDelete" class="modal-close" aria-label="Tutup modal">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-alert-warning" role="alert">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5m.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+          </svg>
+          <div>
+            <strong>Konfirmasi Penghapusan</strong>
+            <p class="delete-confirm-text">
+              Perangkat <strong id="deleteTargetName">-</strong> akan dihapus dari daftar inventaris lab.
+            </p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="btnCancelDelete" class="btn btn-secondary">Batal</button>
+          <button type="button" id="btnConfirmDelete" class="btn btn-danger">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5" />
+            </svg>
+            <span>Ya, Hapus</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Popup: Konfirmasi Reset Data -->
+  <div id="resetModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle" hidden>
+    <div class="modal-dialog modal-dialog--sm">
+      <div class="modal-header">
+        <h2 id="resetModalTitle">Reset ke Data Awal?</h2>
+        <button type="button" id="btnCloseReset" class="modal-close" aria-label="Tutup modal">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-alert-warning modal-alert-warning--amber" role="alert">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z" />
+            <path
+              d="M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466" />
+          </svg>
+          <div>
+            <strong>Konfirmasi Reset Data</strong>
+            <p class="delete-confirm-text">
+              Semua perubahan akan dihapus dan daftar inventaris dikembalikan ke <strong>15 perangkat awal</strong> dari
+              <code>data.json</code>.
+            </p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="btnCancelReset" class="btn btn-secondary">Batal</button>
+          <button type="button" id="btnConfirmReset" class="btn btn-primary">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path fill-rule="evenodd" d="M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z" />
+              <path
+                d="M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466" />
+            </svg>
+            <span>Ya, Reset Data</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alert / Toast Notification -->
+  <div id="toast" class="toast" role="alert" aria-live="assertive" hidden>
+    <span id="toastIcon" class="toast-icon" aria-hidden="true"></span>
+    <span id="toastText" class="toast-text"></span>
+    <button type="button" id="btnCloseToast" class="toast-close" aria-label="Tutup notifikasi">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+        <path
+          d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="app.js?v=13"></script>
+</body>
+
+</html>

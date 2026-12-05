@@ -1,0 +1,122 @@
+[
+  {
+    "id": "INV-001",
+    "nama": "Routerboard RB4011iGS+RM",
+    "merk": "MikroTik",
+    "kategori": "Router & Gateway",
+    "rak": "Rak A-01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-002",
+    "nama": "Catalyst 2960-X 24 Port Gigabit",
+    "merk": "Cisco",
+    "kategori": "Switch & Hub",
+    "rak": "Rak A-01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-003",
+    "nama": "Router ISR 1941 Modular",
+    "merk": "Cisco",
+    "kategori": "Router & Gateway",
+    "rak": "Rak A-02",
+    "kondisi": "Perbaikan"
+  },
+  {
+    "id": "INV-004",
+    "nama": "UniFi AP AC Pro Dual-Band",
+    "merk": "Ubiquiti",
+    "kategori": "Wireless & AP",
+    "rak": "Meja Praktik 01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-005",
+    "nama": "Fusion Splicer Type-82C+",
+    "merk": "Sumitomo",
+    "kategori": "Fiber Optik & Kabel",
+    "rak": "Lemari Alat 01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-006",
+    "nama": "OTDR SmartOTDR 100AS",
+    "merk": "Viavi",
+    "kategori": "Alat Ukur & Tools",
+    "rak": "Lemari Alat 01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-007",
+    "nama": "CableIQ Qualification Tester",
+    "merk": "Fluke Networks",
+    "kategori": "Alat Ukur & Tools",
+    "rak": "Meja Teknisi",
+    "kondisi": "Perbaikan"
+  },
+  {
+    "id": "INV-008",
+    "nama": "PowerEdge R740 Rack Server",
+    "merk": "Dell",
+    "kategori": "Server & Rack",
+    "rak": "Rak B-01",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-009",
+    "nama": "Managed Switch TL-SG3428",
+    "merk": "TP-Link",
+    "kategori": "Switch & Hub",
+    "rak": "Meja Praktik 02",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-010",
+    "nama": "hAP ac2 Dual-Concurrent",
+    "merk": "MikroTik",
+    "kategori": "Wireless & AP",
+    "rak": "Meja Praktik 03",
+    "kondisi": "Rusak"
+  },
+  {
+    "id": "INV-011",
+    "nama": "Optical Power Meter + VFL",
+    "merk": "Joinwit",
+    "kategori": "Fiber Optik & Kabel",
+    "rak": "Lemari Alat 02",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-012",
+    "nama": "Patch Panel Cat6 24-Port",
+    "merk": "Panduit",
+    "kategori": "Server & Rack",
+    "rak": "Rak A-02",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-013",
+    "nama": "RouterBoard CRS326-24G-2S+RM",
+    "merk": "MikroTik",
+    "kategori": "Switch & Hub",
+    "rak": "Rak B-02",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-014",
+    "nama": "Crimping Tool Modular RJ45/RJ11",
+    "merk": "Pro'sKit",
+    "kategori": "Alat Ukur & Tools",
+    "rak": "Meja Teknisi",
+    "kondisi": "Baik"
+  },
+  {
+    "id": "INV-015",
+    "nama": "Media Converter Fiber Gigabit",
+    "merk": "TP-Link",
+    "kategori": "Fiber Optik & Kabel",
+    "rak": "Meja Praktik 04",
+    "kondisi": "Perbaikan"
+  }
+]
